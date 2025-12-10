@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Assistant Bot")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+971044ba685f2d52596f7679c015a3384450bd7e")]
 [assembly: System.Reflection.AssemblyProductAttribute("Assistant Bot")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Assistant Bot")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

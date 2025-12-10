@@ -1,0 +1,24 @@
+C:\Users\Артём\RiderProjects\Assistant Bot\Assistant Bot\bin\Debug\net9.0\Assistant Bot.exe
+C:\Users\Артём\RiderProjects\Assistant Bot\Assistant Bot\bin\Debug\net9.0\Assistant Bot.deps.json
+C:\Users\Артём\RiderProjects\Assistant Bot\Assistant Bot\bin\Debug\net9.0\Assistant Bot.runtimeconfig.json
+C:\Users\Артём\RiderProjects\Assistant Bot\Assistant Bot\bin\Debug\net9.0\Assistant Bot.dll
+C:\Users\Артём\RiderProjects\Assistant Bot\Assistant Bot\bin\Debug\net9.0\Assistant Bot.pdb
+C:\Users\Артём\RiderProjects\Assistant Bot\Assistant Bot\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Артём\RiderProjects\Assistant Bot\Assistant Bot\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\Артём\RiderProjects\Assistant Bot\Assistant Bot\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Артём\RiderProjects\Assistant Bot\Assistant Bot\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\Артём\RiderProjects\Assistant Bot\Assistant Bot\bin\Debug\net9.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Users\Артём\RiderProjects\Assistant Bot\Assistant Bot\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Артём\RiderProjects\Assistant Bot\Assistant Bot\bin\Debug\net9.0\Telegram.Bot.dll
+C:\Users\Артём\RiderProjects\Assistant Bot\Assistant Bot\obj\Debug\net9.0\Assistant Bot.csproj.AssemblyReference.cache
+C:\Users\Артём\RiderProjects\Assistant Bot\Assistant Bot\obj\Debug\net9.0\Assistant Bot.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Артём\RiderProjects\Assistant Bot\Assistant Bot\obj\Debug\net9.0\Assistant Bot.AssemblyInfoInputs.cache
+C:\Users\Артём\RiderProjects\Assistant Bot\Assistant Bot\obj\Debug\net9.0\Assistant Bot.AssemblyInfo.cs
+C:\Users\Артём\RiderProjects\Assistant Bot\Assistant Bot\obj\Debug\net9.0\Assistant Bot.csproj.CoreCompileInputs.cache
+C:\Users\Артём\RiderProjects\Assistant Bot\Assistant Bot\obj\Debug\net9.0\Assistant Bot.sourcelink.json
+C:\Users\Артём\RiderProjects\Assistant Bot\Assistant Bot\obj\Debug\net9.0\Assistan.9786E00F.Up2Date
+C:\Users\Артём\RiderProjects\Assistant Bot\Assistant Bot\obj\Debug\net9.0\Assistant Bot.dll
+C:\Users\Артём\RiderProjects\Assistant Bot\Assistant Bot\obj\Debug\net9.0\refint\Assistant Bot.dll
+C:\Users\Артём\RiderProjects\Assistant Bot\Assistant Bot\obj\Debug\net9.0\Assistant Bot.pdb
+C:\Users\Артём\RiderProjects\Assistant Bot\Assistant Bot\obj\Debug\net9.0\Assistant Bot.genruntimeconfig.cache
+C:\Users\Артём\RiderProjects\Assistant Bot\Assistant Bot\obj\Debug\net9.0\ref\Assistant Bot.dll
