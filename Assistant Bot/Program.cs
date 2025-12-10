@@ -22,7 +22,7 @@ public static class Program
 
     public static async Task Main(string[] args)
     {
-        var token = "8200386835:AAGqYivW9t-ytS3BIUTxqZBorUlPR0UOwOs";
+        var token = "8370693099:AAHDPYL02V6Z4J3XjmaO-BbyCoGWC-05uwE";
 
         using var cts = new CancellationTokenSource();
         var bot = new TelegramBotClient(token);
